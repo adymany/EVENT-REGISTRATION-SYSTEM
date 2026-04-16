@@ -1,0 +1,45 @@
+{
+  "name": "kgn-bagi",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "start": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "eslint .",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.0.0",
+    "@capacitor/app": "^8.1.0",
+    "@capacitor/core": "^7.0.0",
+    "@capawesome/capacitor-background-task": "^8.0.2",
+    "@codetrix-studio/capacitor-google-auth": "^3.4.0-rc.4",
+    "cordova-plugin-sms": "^1.0.5",
+    "date-fns": "^4.1.0",
+    "firebase": "^11.10.0",
+    "framer-motion": "^12.4.10",
+    "lucide-react": "^0.479.0",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "react-firebase-hooks": "^5.1.1"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^3.0.5",
+    "@capacitor/cli": "^7.0.0",
+    "@eslint/js": "^9.17.0",
+    "@types/node": "^22.10.2",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@vitejs/plugin-react": "^4.3.4",
+    "eslint": "^9.17.0",
+    "eslint-plugin-react-hooks": "^5.0.0",
+    "eslint-plugin-react-refresh": "^0.4.16",
+    "firebase-tools": "^15.12.0",
+    "globals": "^15.14.0",
+    "typescript": "~5.6.2",
+    "typescript-eslint": "^8.18.2",
+    "vite": "^6.0.5"
+  }
+}

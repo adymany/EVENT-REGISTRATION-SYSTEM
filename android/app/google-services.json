@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "1063675440471",
+    "project_id": "kgn-bagi-booking-777",
+    "storage_bucket": "kgn-bagi-booking-777.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1063675440471:android:99461fbe839046c3e4e212",
+        "android_client_info": {
+          "package_name": "com.kgnbagi.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1063675440471-gaq69fitsn2n20u7j33u74jef54j8bk3.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.kgnbagi.app",
+            "certificate_hash": "0e887995452668d05b1c23e4e3fcb21a858193c4"
+          }
+        },
+        {
+          "client_id": "1063675440471-20rdk225p13dko26qo0ol2ce2luuq3oj.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCbsdyrz7nX7ot1BC_CJSMTPTvK5H0WQCQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1063675440471-20rdk225p13dko26qo0ol2ce2luuq3oj.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">KGN Bagi</string>
+    <string name="title_activity_main">KGN Bagi</string>
+    <string name="package_name">com.kgnbagi.app</string>
+    <string name="custom_url_scheme">com.kgnbagi.app</string>
+    <string name="server_client_id">1063675440471-20rdk225p13dko26qo0ol2ce2luuq3oj.apps.googleusercontent.com</string>
+    <string name="google_client_id">1063675440471-gaq69fitsn2n20u7j33u74jef54j8bk3.apps.googleusercontent.com</string>
+</resources>
